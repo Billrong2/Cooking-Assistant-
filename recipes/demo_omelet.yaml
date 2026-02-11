@@ -1,0 +1,23 @@
+title: "Simple Omelet"
+default_min_duration_s: 6.0
+default_min_activity: 0.010
+steps:
+  - instruction: "Crack eggs into a bowl."
+    min_duration_s: 5.0
+    min_activity: 0.008
+    notes: "Look for hand motion over bowl area."
+
+  - instruction: "Whisk eggs until texture is uniform."
+    min_duration_s: 8.0
+    min_activity: 0.012
+    notes: "Continuous whisking motion should be detected."
+
+  - instruction: "Pour eggs into heated pan."
+    min_duration_s: 5.0
+    min_activity: 0.010
+    notes: "Motion should shift from bowl to pan region."
+
+  - instruction: "Fold omelet and plate."
+    min_duration_s: 7.0
+    min_activity: 0.010
+    notes: "Large utensil movement and final transfer to plate."
